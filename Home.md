@@ -31,16 +31,13 @@ place in a smithingupgrades/smithing_table_materials folder of your datapack
     "inclusive": false 
   },
   "outputList": {
-// optional list of other materials it will either accept or deny crafting to
+// Optional list of other materials it will either accept or deny crafting to
     "list": [],
     "inclusive": false
   },
-//Require requiresCustomClient to be set to true, controls how many items in a stack are consumed. 
-//Defaults to 1 and is ignored if requiresCustomClient is set to false.
+// Optionally controls how many items in a stack are consumed, defaults to 1.
   "matCount": 2,
-//Require requiresCustomClient to be set to true,
-// controls how many items in a stack are consumed for each material key. 
-//Ignored if requiresCustomClient is set to false.
+// Optionally controls how many items in a stack are consumed for each material key. 
   "equipmentMatCount": { 
     "horsearmor": "5"
   }
