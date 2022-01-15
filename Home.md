@@ -42,7 +42,7 @@ place in a smithingupgrades/smithing_table_materials folder of your datapack
 // controls how many items in a stack are consumed for each material key. 
 //Ignored if requiresCustomClient is set to false.
   "equipmentMatCount": { 
-    "horsearmor": "5",
-  },
+    "horsearmor": "5"
+  }
 }
 ```
