@@ -5,7 +5,8 @@ place in a smithingupgrades/smithing_table_materials folder of your datapack
 ```javascript
 //iron.json filename
 {
-// The item used to smith this tier, if missing from an initial declaration, or set to "" this material won't be craftable. If it's overwriting it will replace the material item/tag
+// The item used to smith this tier, if missing from an initial declaration,
+// or set to "" this material won't be craftable. If it's overwriting it will replace the material item/tag
   "material": "minecraft:iron_ingot", 
 //Used to tell is the material is a tag or an item.
   "isItem": true, 
@@ -33,9 +34,11 @@ place in a smithingupgrades/smithing_table_materials folder of your datapack
     "list": [],
     "inclusive": false
   },
-//Require requiresCustomClient to be set to true, controls how many items in a stack are consumed. Defaults to 1 and is ignored if requiresCustomClient is set to false.
+//Require requiresCustomClient to be set to true, controls how many items in a stack are consumed. 
+//Defaults to 1 and is ignored if requiresCustomClient is set to false.
   "matCount": 2,
-//Require requiresCustomClient to be set to true, controls how many items in a stack are consumed for each material key. Defaults to 1 and is ignored if requiresCustomClient is set to false.
+//Require requiresCustomClient to be set to true, controls how many items in a stack are consumed for each material key. 
+//Ignored if requiresCustomClient is set to false.
   "equipmentMatCount": { 
     "horsearmor": "5",
   },
